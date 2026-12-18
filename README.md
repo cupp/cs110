@@ -8,6 +8,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 |---|---|---|---|---|
 | 1 | Mon Jan 11, 2027 | Programs and values | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson01-values.ipynb) | [Lesson 1 handout](handouts/cs110-lesson01-handout.md) |
 | 2 | Tue Jan 12, 2027 | Numbers and types | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson02-numbers.ipynb) | [Lesson 2 handout](handouts/cs110-lesson02-handout.md) |
+| 3 | Thu Jan 14, 2027 | Objects you can see | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson03-objects.ipynb) | [Lesson 3 handout](handouts/cs110-lesson03-handout.md) |
 
 ## Using a notebook
 
