@@ -1,3 +1,17 @@
 # cs110
 
 Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University.
+
+## Lessons
+
+| Lesson | Date | Topic | Notebook | Handout |
+|---|---|---|---|---|
+| 1 | Mon Jan 11, 2027 | Programs and values | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson01-values.ipynb) | [Lesson 1 handout](handouts/cs110-lesson01-handout.md) |
+
+## Using a notebook
+
+1. Click **Open in Colab** for the lesson.
+2. Choose **File > Save a copy in Drive**, and work in your copy. Changes to this
+   original aren't saved.
+3. Run the setup cell first. It installs the course's Grid and Robot devices from
+   [cupp/pp1](https://github.com/cupp/pp1).
