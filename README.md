@@ -20,6 +20,14 @@ Work on your own, and submit your copy in Canvas by the due date.
 |---|---|---|---|
 | 1 | Sun Jan 17, 2027, 11:59 pm | Lessons 1 to 3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws01-values-objects.ipynb) |
 
+## Device references
+
+One page each on the Grid and the Robot: every method and attribute, the colors,
+and what the common error messages mean.
+
+- [Grid reference](reference/pp1-grid-reference.md)
+- [Robot reference](reference/pp1-robot-reference.md)
+
 ## Using a notebook
 
 1. Click **Open in Colab** for the lesson.
