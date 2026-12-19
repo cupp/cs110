@@ -11,6 +11,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 3 | Thu Jan 14, 2027 | Objects you can see | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson03-objects.ipynb) | [Lesson 3 handout](handouts/cs110-lesson03-handout.md) |
 | 4 | Tue Jan 19, 2027 | Loops and range | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson04-loops.ipynb) | [Lesson 4 handout](handouts/cs110-lesson04-handout.md) |
 | 5 | Thu Jan 21, 2027 | Strings | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson05-strings.ipynb) | [Lesson 5 handout](handouts/cs110-lesson05-handout.md) |
+| 6 | Mon Jan 25, 2027 | Defining functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson06-functions.ipynb) | [Lesson 6 handout](handouts/cs110-lesson06-handout.md) |
 
 ## Work sets
 
