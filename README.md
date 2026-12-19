@@ -11,6 +11,14 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 3 | Thu Jan 14, 2027 | Objects you can see | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson03-objects.ipynb) | [Lesson 3 handout](handouts/cs110-lesson03-handout.md) |
 | 4 | Tue Jan 19, 2027 | Loops and range | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson04-loops.ipynb) | [Lesson 4 handout](handouts/cs110-lesson04-handout.md) |
 
+## Work sets
+
+Work on your own, and submit your copy in Canvas by the due date.
+
+| Work set | Due | Covers | Notebook |
+|---|---|---|---|
+| 1 | Sun Jan 17, 2027, 11:59 pm | Lessons 1 to 3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws01-values-objects.ipynb) |
+
 ## Using a notebook
 
 1. Click **Open in Colab** for the lesson.
