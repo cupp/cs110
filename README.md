@@ -16,6 +16,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | R1 | Thu Jan 28, 2027 | Recitation 1: Bar charts on the Grid | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-rec01-bar-charts.ipynb) | [Recitation 1 handout](handouts/cs110-rec01-handout.md) |
 | 8 | Mon Feb 1, 2027 | Decisions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson08-decisions.ipynb) | [Lesson 8 handout](handouts/cs110-lesson08-handout.md) |
 | 9 | Tue Feb 2, 2027 | Decisions in functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson09-testing.ipynb) | [Lesson 9 handout](handouts/cs110-lesson09-handout.md) |
+| 10 | Thu Feb 4, 2027 | Lists | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson10-lists.ipynb) | [Lesson 10 handout](handouts/cs110-lesson10-handout.md) |
 
 ## Work sets
 
