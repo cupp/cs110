@@ -14,6 +14,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 6 | Mon Jan 25, 2027 | Defining functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson06-functions.ipynb) | [Lesson 6 handout](handouts/cs110-lesson06-handout.md) |
 | 7 | Tue Jan 26, 2027 | Functions that return values | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson07-return.ipynb) | [Lesson 7 handout](handouts/cs110-lesson07-handout.md) |
 | R1 | Thu Jan 28, 2027 | Recitation 1: Bar charts on the Grid | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-rec01-bar-charts.ipynb) | [Recitation 1 handout](handouts/cs110-rec01-handout.md) |
+| 8 | Mon Feb 1, 2027 | Decisions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson08-decisions.ipynb) | [Lesson 8 handout](handouts/cs110-lesson08-handout.md) |
 
 ## Work sets
 
