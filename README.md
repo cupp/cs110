@@ -23,6 +23,7 @@ Work on your own, and submit your copy in Canvas by the due date.
 |---|---|---|---|
 | 1 | Sun Jan 17, 2027, 11:59 pm | Lessons 1 to 3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws01-values-objects.ipynb) |
 | 2 | Sun Jan 24, 2027, 11:59 pm | Lessons 4 and 5 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws02-loops-strings.ipynb) |
+| 3 | Sun Jan 31, 2027, 11:59 pm | Lessons 6 and 7, Recitation 1 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws03-functions.ipynb) |
 
 ## Device references
 
