@@ -1,0 +1,21 @@
+paint gold
+move
+paint gold
+move
+paint gold
+right
+move
+paint gold
+move
+paint gold
+right
+move
+paint gold
+move
+paint gold
+right
+move
+paint gold
+stop
+move
+paint red
