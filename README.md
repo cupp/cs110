@@ -20,6 +20,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 11 | Mon Feb 8, 2027 | while loops | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson11-while.ipynb) | [Lesson 11 handout](handouts/cs110-lesson11-handout.md) |
 | 12 | Tue Feb 9, 2027 | Loop patterns | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson12-patterns.ipynb) | [Lesson 12 handout](handouts/cs110-lesson12-handout.md) |
 | 13 | Thu Feb 11, 2027 | The longest run, and break | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson13-runs.ipynb) | [Lesson 13 handout](handouts/cs110-lesson13-handout.md) |
+| 14 | Mon Feb 15, 2027 | Reading a data file | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson14-files.ipynb) | [Lesson 14 handout](handouts/cs110-lesson14-handout.md) |
 
 ## Work sets
 
@@ -47,4 +48,5 @@ and what the common error messages mean.
 2. Choose **File > Save a copy in Drive**, and work in your copy. Changes to this
    original aren't saved.
 3. Run the setup cell first. It installs the course's Grid and Robot devices from
-   [cupp/pp1](https://github.com/cupp/pp1).
+   [cupp/pp1](https://github.com/cupp/pp1). From Lesson 14 on, it also downloads
+   the data files the notebook reads, from the [data](data) folder here.
