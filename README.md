@@ -21,6 +21,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 12 | Tue Feb 9, 2027 | Loop patterns | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson12-patterns.ipynb) | [Lesson 12 handout](handouts/cs110-lesson12-handout.md) |
 | 13 | Thu Feb 11, 2027 | The longest run, and break | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson13-runs.ipynb) | [Lesson 13 handout](handouts/cs110-lesson13-handout.md) |
 | 14 | Mon Feb 15, 2027 | Reading a data file | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson14-files.ipynb) | [Lesson 14 handout](handouts/cs110-lesson14-handout.md) |
+| R2 | Tue Feb 16, 2027 | Recitation 2: Rainfall analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-rec02-rainfall.ipynb) | [Recitation 2 handout](handouts/cs110-rec02-handout.md) |
 
 ## Work sets
 
