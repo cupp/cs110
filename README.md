@@ -31,6 +31,7 @@ Work on your own, and submit your copy in Canvas by the due date.
 | 2 | Sun Jan 24, 2027, 11:59 pm | Lessons 4 and 5 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws02-loops-strings.ipynb) |
 | 3 | Sun Jan 31, 2027, 11:59 pm | Lessons 6 and 7, Recitation 1 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws03-functions.ipynb) |
 | 4 | Sun Feb 7, 2027, 11:59 pm | Lessons 8 to 10 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws04-decisions-lists.ipynb) |
+| 5 | Sun Feb 14, 2027, 11:59 pm | Lessons 11 to 13 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-ws05-loops.ipynb) |
 
 ## Device references
 
