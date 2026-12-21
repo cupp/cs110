@@ -19,6 +19,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 10 | Thu Feb 4, 2027 | Lists | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson10-lists.ipynb) | [Lesson 10 handout](handouts/cs110-lesson10-handout.md) |
 | 11 | Mon Feb 8, 2027 | while loops | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson11-while.ipynb) | [Lesson 11 handout](handouts/cs110-lesson11-handout.md) |
 | 12 | Tue Feb 9, 2027 | Loop patterns | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson12-patterns.ipynb) | [Lesson 12 handout](handouts/cs110-lesson12-handout.md) |
+| 13 | Thu Feb 11, 2027 | The longest run, and break | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson13-runs.ipynb) | [Lesson 13 handout](handouts/cs110-lesson13-handout.md) |
 
 ## Work sets
 
