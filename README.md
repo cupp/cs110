@@ -32,6 +32,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 22 | Tue Mar 16, 2027 | Top-down design | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson22-design.ipynb) | [Lesson 22 handout](handouts/cs110-lesson22-handout.md) |
 | 23 | Thu Mar 18, 2027 | Writing a module | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson23-modules.ipynb) | [Lesson 23 handout](handouts/cs110-lesson23-handout.md) |
 | R3 | Mon Mar 22, 2027 | Recitation 3: The random-walk robot | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-rec03-random-walk.ipynb) | [Recitation 3 handout](handouts/cs110-rec03-handout.md) |
+| 24 | Tue Mar 23, 2027 | Nested loops you can see | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson24-nested.ipynb) | [Lesson 24 handout](handouts/cs110-lesson24-handout.md) |
 
 ## Work sets
 
