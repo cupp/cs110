@@ -35,6 +35,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 24 | Tue Mar 23, 2027 | Nested loops you can see | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson24-nested.ipynb) | [Lesson 24 handout](handouts/cs110-lesson24-handout.md) |
 | 25 | Thu Mar 25, 2027 | Nested loops with lists | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson25-pairs.ipynb) | [Lesson 25 handout](handouts/cs110-lesson25-handout.md) |
 | 26 | Mon Mar 29, 2027 | Running time | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson26-runtime.ipynb) | [Lesson 26 handout](handouts/cs110-lesson26-handout.md) |
+| 27 | Tue Mar 30, 2027 | Review for Midterm 2 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson27-review.ipynb) | [Lesson 27 handout](handouts/cs110-lesson27-handout.md) |
 
 ## Work sets
 
