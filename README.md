@@ -30,6 +30,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 20 | Thu Mar 11, 2027 | Libraries and random | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson20-random.ipynb) | [Lesson 20 handout](handouts/cs110-lesson20-handout.md) |
 | 21 | Mon Mar 15, 2027 | Simulation, and testing random code | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson21-simulation.ipynb) | [Lesson 21 handout](handouts/cs110-lesson21-handout.md) |
 | 22 | Tue Mar 16, 2027 | Top-down design | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson22-design.ipynb) | [Lesson 22 handout](handouts/cs110-lesson22-handout.md) |
+| 23 | Thu Mar 18, 2027 | Writing a module | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson23-modules.ipynb) | [Lesson 23 handout](handouts/cs110-lesson23-handout.md) |
 
 ## Work sets
 
