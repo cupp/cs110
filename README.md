@@ -37,6 +37,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 26 | Mon Mar 29, 2027 | Running time | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson26-runtime.ipynb) | [Lesson 26 handout](handouts/cs110-lesson26-handout.md) |
 | 27 | Tue Mar 30, 2027 | Review for Midterm 2 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson27-review.ipynb) | [Lesson 27 handout](handouts/cs110-lesson27-handout.md) |
 | 28 | Mon Apr 5, 2027 | Two-dimensional lists | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson28-tables.ipynb) | [Lesson 28 handout](handouts/cs110-lesson28-handout.md) |
+| 29 | Tue Apr 6, 2027 | List comprehensions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson29-comprehensions.ipynb) | [Lesson 29 handout](handouts/cs110-lesson29-handout.md) |
 
 ## Work sets
 
