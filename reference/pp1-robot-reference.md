@@ -5,7 +5,7 @@ faces south. Attributes take no parentheses.
 
 | You write | What it does |
 |----------------------------------|------------------------------------------------------------------|
-| `Robot(width, height)` | An empty room (sizes 1 to 30); the robot starts at the top left, facing east. |
+| `Robot(width, height, start=(x, y))` | An empty room (sizes 1 to 30), the robot facing east at column x, row y; without start, at the top left. |
 | **Acts** | |
 | `robot.move()` | Move one square forward. Moving into a wall or edge crashes the robot. |
 | `robot.turn_left()` | Turn 90 degrees to the left, staying on the same square. |
