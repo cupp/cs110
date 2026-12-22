@@ -40,6 +40,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 29 | Tue Apr 6, 2027 | List comprehensions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson29-comprehensions.ipynb) | [Lesson 29 handout](handouts/cs110-lesson29-handout.md) |
 | 30 | Thu Apr 8, 2027 | Nested comprehensions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson30-nested-comprehensions.ipynb) | [Lesson 30 handout](handouts/cs110-lesson30-handout.md) |
 | 31 | Mon Apr 12, 2027 | Grids in use | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson31-boards.ipynb) | [Lesson 31 handout](handouts/cs110-lesson31-handout.md) |
+| R4 | Tue Apr 13, 2027 | Recitation 4: The Game of Life on the Grid | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-rec04-life.ipynb) | [Recitation 4 handout](handouts/cs110-rec04-handout.md) |
 
 ## Work sets
 
