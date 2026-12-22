@@ -28,6 +28,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 18 | Mon Mar 8, 2027 | Dictionaries and sets with loops | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson18-groups.ipynb) | [Lesson 18 handout](handouts/cs110-lesson18-handout.md) |
 | 19 | Tue Mar 9, 2027 | Lists and functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson19-aliasing.ipynb) | [Lesson 19 handout](handouts/cs110-lesson19-handout.md) |
 | 20 | Thu Mar 11, 2027 | Libraries and random | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson20-random.ipynb) | [Lesson 20 handout](handouts/cs110-lesson20-handout.md) |
+| 21 | Mon Mar 15, 2027 | Simulation, and testing random code | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson21-simulation.ipynb) | [Lesson 21 handout](handouts/cs110-lesson21-handout.md) |
 
 ## Work sets
 
