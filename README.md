@@ -33,6 +33,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 23 | Thu Mar 18, 2027 | Writing a module | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson23-modules.ipynb) | [Lesson 23 handout](handouts/cs110-lesson23-handout.md) |
 | R3 | Mon Mar 22, 2027 | Recitation 3: The random-walk robot | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-rec03-random-walk.ipynb) | [Recitation 3 handout](handouts/cs110-rec03-handout.md) |
 | 24 | Tue Mar 23, 2027 | Nested loops you can see | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson24-nested.ipynb) | [Lesson 24 handout](handouts/cs110-lesson24-handout.md) |
+| 25 | Thu Mar 25, 2027 | Nested loops with lists | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson25-pairs.ipynb) | [Lesson 25 handout](handouts/cs110-lesson25-handout.md) |
 
 ## Work sets
 
