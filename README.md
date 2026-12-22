@@ -26,6 +26,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 16 | Tue Feb 23, 2027 | Tuples and `*args` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson16-tuples.ipynb) | [Lesson 16 handout](handouts/cs110-lesson16-handout.md) |
 | 17 | Thu Feb 25, 2027 | Dictionaries, and default values | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson17-dicts.ipynb) | [Lesson 17 handout](handouts/cs110-lesson17-handout.md) |
 | 18 | Mon Mar 8, 2027 | Dictionaries and sets with loops | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson18-groups.ipynb) | [Lesson 18 handout](handouts/cs110-lesson18-handout.md) |
+| 19 | Tue Mar 9, 2027 | Lists and functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson19-aliasing.ipynb) | [Lesson 19 handout](handouts/cs110-lesson19-handout.md) |
 
 ## Work sets
 
