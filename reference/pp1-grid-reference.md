@@ -16,13 +16,13 @@ methods that *answer* give back a value; attributes take no parentheses.
 | `grid.width` | How many columns: x goes from 0 to width&nbsp;-&nbsp;1. |
 | `grid.height` | How many rows: y goes from 0 to height&nbsp;-&nbsp;1. |
 
-**Colors.** A name in quotes, such as `'red'`, `'orange'`, `'gold'`, `'yellow'`, `'green'`, `'lime'`, `'teal'`, `'skyblue'`, `'blue'`, `'navy'`, `'purple'`, `'pink'`, `'brown'`, `'white'`, `'gray'`, `'black'`,
+**Colors.** A name in quotes, such as `'red'`, `'orange'`, `'yellow'`, `'green'`, `'skyblue'`, `'blue'`, `'purple'`, `'white'`, `'gray'`, `'black'`,
 or any of the 148 web color names; a code such as `'#ff8800'`;
-or an `(r, g, b)` tuple of numbers from 0 to 255.
+or an `(r, g, b)` tuple of numbers from 0 to 255. `load_picture(name, width, height)`
+gives the picture `'arrow'`, `'mountains'`, `'rainbow'`, `'smiley'` or `'sunset'` as rows of such tuples: `picture[y][x]`.
 
-**Text pictures.** `print(grid)` draws the grid in text: `.` for the background
-color and otherwise each color's first letter, capitalized. A 5 x 3 grid with
-`(0, 0)` red and `(4, 2)` sky blue:
+**Text pictures.** `print(grid)` shows `.` for the background color and otherwise
+each color's first letter, capitalized. Here `(0, 0)` is red and `(4, 2)` sky blue:
 
 ```
 R . . . .
