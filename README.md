@@ -44,6 +44,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | 32 | Thu Apr 15, 2027 | Pictures as grids | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson32-pictures.ipynb) | [Lesson 32 handout](handouts/cs110-lesson32-handout.md) |
 | 33 | Mon Apr 19, 2027 | Nested data: a concordance | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson33-concordance.ipynb) | [Lesson 33 handout](handouts/cs110-lesson33-handout.md) |
 | 34 | Tue Apr 20, 2027 | Final review 1: Lessons 24 to 33 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson34-review.ipynb) | [Lesson 34 handout](handouts/cs110-lesson34-handout.md) |
+| 35 | Thu Apr 22, 2027 | Final review 2: Lessons 1 to 23, and what comes next | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson35-review.ipynb) | [Lesson 35 handout](handouts/cs110-lesson35-handout.md) |
 
 ## Work sets
 

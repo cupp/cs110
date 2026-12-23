@@ -41,7 +41,7 @@ Circle the **two topics you feel least sure about**, and do those first.
 
 | Topic | Lessons | Problem |
 |---|---|---|
-| A. Nested loops on a Grid | 24 | `draw_border` |
+| A. Nested loops on a Grid | 24 | `draw_graph_paper` |
 | B. Every pair, stopping early | 25, 26 | `has_pair_sum` |
 | C. Rows of a table | 28, 29 | `best_row` |
 | D. Neighbors and bounds | 31, R4 | `is_peak` |
