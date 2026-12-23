@@ -43,6 +43,7 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 | R4 | Tue Apr 13, 2027 | Recitation 4: The Game of Life on the Grid | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-rec04-life.ipynb) | [Recitation 4 handout](handouts/cs110-rec04-handout.md) |
 | 32 | Thu Apr 15, 2027 | Pictures as grids | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson32-pictures.ipynb) | [Lesson 32 handout](handouts/cs110-lesson32-handout.md) |
 | 33 | Mon Apr 19, 2027 | Nested data: a concordance | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson33-concordance.ipynb) | [Lesson 33 handout](handouts/cs110-lesson33-handout.md) |
+| 34 | Tue Apr 20, 2027 | Final review 1: Lessons 24 to 33 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cupp/cs110/blob/main/notebooks/cs110-lesson34-review.ipynb) | [Lesson 34 handout](handouts/cs110-lesson34-handout.md) |
 
 ## Work sets
 
