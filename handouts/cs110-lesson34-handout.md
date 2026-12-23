@@ -1,6 +1,6 @@
 # CS 110 Lesson 34 handout: Final review 1: Lessons 24 to 33
 
-The final exam is in finals week, on paper, with **no notes**. It covers the whole course and is **weighted toward Lessons 24 to 33**, which today reviews. Lesson 35 reviews Lessons 1 to 23.
+The final exam is on **Thursday, April 29, 2027, at 10:30 AM** (2 hours), on paper, with **no notes**. It covers the whole course and is **weighted toward Lessons 24 to 33**, which today reviews. Lesson 35 reviews Lessons 1 to 23.
 
 ## How today works
 
