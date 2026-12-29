@@ -4,6 +4,8 @@ Notebooks for CS110 (Programming Principles I) lectures at Pepperdine University
 
 ## Lessons
 
+Each lesson's notebook and handout open at 3:50 pm on the day of the lesson.
+
 | Lesson | Date | Topic | Notebook | Handout |
 |---|---|---|---|---|
 | 1 | Mon Jan 11, 2027 | Programs and values | Opens Mon Jan 11, 3:50 pm | |
